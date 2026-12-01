@@ -224,6 +224,12 @@ CI step.
 
 Used in production by TypeorDrop (https://www.typeordrop.com) - free online file tools.
 
+## Where this is used
+
+[typeordrop.com](https://www.typeordrop.com) runs this on 139 tool
+pages. Average search position went from 80 to 52 in six weeks after
+the shells went live.
+
 ## Contributing and license
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). MIT, see [LICENSE](LICENSE).
