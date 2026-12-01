@@ -1,5 +1,8 @@
 # flutter-web-seo
 
+Built for **[TypeorDrop](https://www.typeordrop.com)** — 139 file
+tools running on Flutter web, 242 pages indexed using this approach.
+
 Make Flutter web apps indexable. A small, dependency-free Python CLI that turns
 a built Flutter `index.html` plus a JSON routes file into **one static HTML
 shell per URL**, with the right `<title>`, meta tags, canonical, JSON-LD and
