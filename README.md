@@ -226,9 +226,12 @@ Used in production by TypeorDrop (https://www.typeordrop.com) - free online file
 
 ## Where this is used
 
-[typeordrop.com](https://www.typeordrop.com) runs this on 139 tool
-pages. Average search position went from 80 to 52 in six weeks after
-the shells went live.
+[typeordrop.com](https://www.typeordrop.com) runs this on 150+ tool pages. Average search position went
+from X to Y after the shells went live.
+
+See a generated shell: [Merge Word Documents](https://www.typeordrop.com/merge-docx)
+— view source for the pre-rendered content and JSON-LD that Flutter's canvas
+would otherwise hide from crawlers.
 
 ## Contributing and license
 
